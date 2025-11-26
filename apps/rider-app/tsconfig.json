@@ -1,0 +1,24 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@yellow-ride/yellow-sdk": [
+        "../../packages/yellow-sdk/src"
+      ],
+      "@yellow-ride/shared-types": [
+        "../../packages/shared-types/src"
+      ],
+      "@yellow-ride/utils": [
+        "../../packages/utils/src"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx"
+  ]
+}

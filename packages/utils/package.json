@@ -1,0 +1,18 @@
+{
+  "name": "@yellow-ride/utils",
+  "version": "1.0.0",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@yellow-ride/shared-types": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "eslint": "^8.57.0"
+  }
+}
+

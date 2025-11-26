@@ -1,0 +1,43 @@
+{
+  "name": "yellow-ride",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Uber-type ride-sharing application built on Yellow Network (ERC-7824)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:rider": "npm run dev --workspace=apps/rider-app",
+    "dev:driver": "npm run dev --workspace=apps/driver-app",
+    "dev:admin": "npm run dev --workspace=apps/admin-panel",
+    "build:rider": "npm run build --workspace=apps/rider-app",
+    "build:driver": "npm run build --workspace=apps/driver-app",
+    "build:admin": "npm run build --workspace=apps/admin-panel",
+    "test:yellow": "node scripts/test-yellow.js",
+    "lint": "npm run lint --workspaces",
+    "type-check": "npm run type-check --workspaces"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "yellow-network",
+    "erc-7824",
+    "nitrolite",
+    "ride-sharing",
+    "state-channels",
+    "react-native",
+    "expo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "dotenv": "^16.4.0",
+    "tsx": "^4.7.0"
+  },
+  "dependencies": {
+    "@erc7824/nitrolite": "^0.4.0"
+  }
+}
